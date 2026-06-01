@@ -1,95 +1,55 @@
-<div align="center">
-
 # Mohamed Zidan
-### Flutter Developer · Cairo, Egypt
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-muhamedxzidan.github.io-4f8cff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://muhamedxzidan.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamedxzidan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedxzidan/)
-[![Email](https://img.shields.io/badge/Email-mohamed.zidanx99@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamed.zidanx99@gmail.com)
-
-</div>
+### Flutter Developer (Mobile · Windows Desktop · Web)
+📍 **Suez, Egypt** (Remote-friendly)  
+💼 **Available for: Freelance & Full-time Roles**  
+📄 **[View CV / Resume](https://docs.google.com/document/d/195ALfAUOloWoIeqncmdF3PQK4UmSunm3oPpofEqUyRk/edit?usp=sharing)**
 
 ---
 
 ### 👋 About Me
+I am a results-driven Flutter developer building high-performance, scalable cross-platform systems. I design and deliver complete production ecosystems—connecting web admin panels, desktop POS software, and client/delivery mobile apps with robust backend architectures. 
 
-Flutter developer with 2+ years of experience building production apps across **Mobile**, **Windows Desktop**, and **Web** — delivered to real clients with clean architecture and real backends.
-
-- 🚀 Shipping Flutter apps across mobile, desktop, and web
-- 🏗️ Clean Architecture (2-layer) · Cubit/Bloc · Firebase · Supabase
-- 🖥️ Specialized in **Windows desktop** apps with offline-first storage
-- 📍 Based in Cairo, Egypt · Available for freelance
+I leverage modern AI-assisted engineering tools and prompt engineering to dramatically accelerate delivery speed while maintaining clean, maintainable code architectures.
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Technical Skills
 
-<div align="center">
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-</div>
+*   **Core Development:** Flutter (Mobile, Desktop, Web), Dart, Clean Architecture (2-layer / Feature-first), responsive UI (`flutter_screenutil`).
+*   **State & Navigation:** Cubit / Bloc, GetIt (Dependency Injection), go_router, Repository Pattern.
+*   **Backend & Data:** Firebase (Auth, Firestore, Hosting), Supabase, Isar Database (Offline-first / local cache), SQLite.
+*   **DevOps & Automation:** GitHub Actions CI/CD, Git branching workflows, Git Flow.
+*   **AI & Productivity:** AI-assisted development (Cursor, Cline, Claude Code), Prompt Engineering, code refactoring and optimization.
+*   **Hardware Integration:** Direct ESC/POS thermal receipt printing via USB.
 
 ---
 
-### 🚀 Featured Project — Laundry SaaS Platform
+### 🚀 Highlighted Projects
 
-> A full-scale multi-tenant laundry management SaaS serving multiple laundry businesses from a single platform — each with isolated data, real-time order streaming, and role-based access.
+#### 🧺 1. Laundry SaaS Platform
+*A multi-tenant laundry management ecosystem serving businesses from a single platform with complete data isolation, role-based access, and real-time operations.*
+*   **Components:** Super Admin Web Dashboard + Cashier Web/Desktop Panel + Delivery Mobile App.
+*   **Key Tech:** Flutter, Firebase (Auth, Firestore, Hosting), Cubit, Isar DB (Offline-first local cache), direct USB ESC/POS thermal printing.
+*   **Details:** Live orders streaming, cashier treasury flow, driver order dispatching, automatic receipt printing.
 
-**Platforms:**
-- 📱 **Mobile app** — for drivers & field staff
-- 🖥️ **Windows Desktop app** — in-store POS with thermal receipt printing
-- 🌐 **Web Admin Dashboard** — full business management per tenant
+#### 📚 2. Bookia Store
+*A production-style Flutter bookstore app built with rigorous clean architecture and robust UX design.*
+*   **Features:** Complete auth flow (login, register, forgot password, OTP, reset password), localized English & Arabic support (`easy_localization`).
+*   **Key Tech:** Flutter, BLoC/Cubit, Feature-First structure, `pinput`, `dio` for API requests, `shared_preferences`, `skeletonizer`, custom animations.
 
-**Key Features:**
-
-| Feature | Details |
-|---|---|
-| 👑 **Owner Panel** | Full business overview, revenue, analytics per branch |
-| 🧑‍💼 **Admin Panel** | Order management, staff control, settings |
-| 💰 **Cashier Module** | Treasury management, daily cash flow, receipts |
-| 🚗 **Driver App** | Real-time order assignment & status updates |
-| ⚡ **Live Order Stream** | Real-time updates via Firebase streams across all roles |
-| 🏢 **Multi-tenant** | Multiple laundry businesses, fully isolated data |
-| 🖨️ **Thermal Printing** | ESC/POS receipt printing via direct USB on Windows |
-| 📴 **Offline-first** | Local storage with Isar DB + Firebase sync |
-| 🔐 **Role-based Access** | Owner / Admin / Cashier / Driver — each sees only their scope |
-
-**Tech Stack:**
-
-`Flutter` `Firebase Firestore` `Firebase Auth` `Firebase Hosting` `Cubit` `go_router` `Isar DB` `flutter_screenutil` `ESC/POS` `GitHub Actions`
+#### 🚗 3. Vaygoo (Team Project)
+*A multi-sided service platform connecting clients and service providers managed by a central admin dashboard.*
+*   **My Contributions:** Category organization, homepage layout restructuring, Google & Facebook login integration, localization system, profile module.
+*   **Key Tech:** Flutter, Supabase, Bloc, Git branching collaboration.
 
 ---
 
-### ✈️ Other Projects
+### 📞 Contact & Socials
 
-| Project | Platform | Stack | Description |
-|---|---|---|---|
-| ✈️ **Vaygoo** | Mobile | Flutter, Supabase, Bloc | Team project · Clean Architecture · withdraw flow · Git branching |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=muhamedxzidan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhamedxzidan&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-### 🤝 Let's Work Together
-
-> Available for freelance projects — Mobile apps, Windows Desktop tools, and Flutter Web dashboards.
-
-<div align="center">
-
-**[🌐 Visit Portfolio](https://muhamedxzidan.github.io)** · **[💼 LinkedIn](https://www.linkedin.com/in/mohamedxzidan/)** · **[📧 Email Me](mailto:mohamed.zidanx99@gmail.com)**
-
-</div>
+*   **Portfolio:** [muhamedxzidan.github.io](https://muhamedxzidan.github.io)
+*   **WhatsApp / Phone:** [+20 1210560229](https://wa.me/201210560229)
+*   **LinkedIn:** [linkedin.com/in/mohamedxzidan](https://www.linkedin.com/in/mohamedxzidan/)
+*   **Email:** [mohamed.zidanx99@gmail.com](mailto:mohamed.zidanx99@gmail.com)
+*   **Facebook:** [facebook.com/mohamedxzedan](https://www.facebook.com/mohamedxzedan)
+*   **GitHub:** [github.com/muhamedxzidan](https://github.com/muhamedxzidan)
