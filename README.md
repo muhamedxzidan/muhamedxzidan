@@ -1,55 +1,74 @@
-# Mohamed Zidan
+<div align="center">
 
-### Flutter Developer (Mobile · Windows Desktop · Web)
-📍 **Suez, Egypt** (Remote-friendly)  
-💼 **Available for: Freelance & Full-time Roles**  
-📄 **[View CV / Resume](https://docs.google.com/document/d/195ALfAUOloWoIeqncmdF3PQK4UmSunm3oPpofEqUyRk/edit?usp=sharing)**
+# Hi, I'm Mohamed Zidan 👋
 
----
+**Junior Flutter Developer** · Mobile · Web · Windows Desktop
 
-### 👋 About Me
-I am a results-driven Flutter developer building high-performance, scalable cross-platform systems. I design and deliver complete production ecosystems—connecting web admin panels, desktop POS software, and client/delivery mobile apps with robust backend architectures. 
+I build production cross-platform systems — POS, warehouse and operations suites — with Clean Architecture, BLoC/Cubit and real backends, shipped to the **App Store**, **Google Play** and the web.
 
-I leverage modern AI-assisted engineering tools and prompt engineering to dramatically accelerate delivery speed while maintaining clean, maintainable code architectures.
+[![Portfolio](https://img.shields.io/badge/Portfolio-muhamedxzidan.github.io-4f8cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muhamedxzidan.github.io/)
+[![CV](https://img.shields.io/badge/Resume-CV%20PDF-7c5cfc?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://muhamedxzidan.github.io/Mohamed_Zidan_Flutter_Developer_CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamedxzidan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedxzidan/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohamed.zidanx99@gmail.com)
 
----
+📍 Suez, Egypt · Remote-friendly · Open to freelance & full-time roles
 
-### 🛠️ Technical Skills
-
-*   **Core Development:** Flutter (Mobile, Desktop, Web), Dart, Clean Architecture (2-layer / Feature-first), responsive UI (`flutter_screenutil`).
-*   **State & Navigation:** Cubit / Bloc, GetIt (Dependency Injection), go_router, Repository Pattern.
-*   **Backend & Data:** Firebase (Auth, Firestore, Hosting), Supabase, Isar Database (Offline-first / local cache), SQLite.
-*   **DevOps & Automation:** GitHub Actions CI/CD, Git branching workflows, Git Flow.
-*   **AI & Productivity:** AI-assisted development (Cursor, Cline, Claude Code), Prompt Engineering, code refactoring and optimization.
-*   **Hardware Integration:** Direct ESC/POS thermal receipt printing via USB.
+</div>
 
 ---
 
-### 🚀 Highlighted Projects
+### 🚀 Featured Projects
 
-#### 🧺 1. Laundry SaaS Platform
-*A multi-tenant laundry management ecosystem serving businesses from a single platform with complete data isolation, role-based access, and real-time operations.*
-*   **Components:** Super Admin Web Dashboard + Cashier Web/Desktop Panel + Delivery Mobile App.
-*   **Key Tech:** Flutter, Firebase (Auth, Firestore, Hosting), Cubit, Isar DB (Offline-first local cache), direct USB ESC/POS thermal printing.
-*   **Details:** Live orders streaming, cashier treasury flow, driver order dispatching, automatic receipt printing.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://muhamedxzidan.github.io/#project-stocked"><img src="https://muhamedxzidan.github.io/assets/image/stocked_dashboard.png" alt="Stocked warehouse dashboard" /></a>
+      <h4>📦 Stocked — 3PL Warehouse & Fulfillment</h4>
+      Multi-merchant warehouse system for a shipping company: per-unit serialized barcodes, receiving, dispatch, 3-stage returns, stocktakes and a merchant self-service portal with Excel order import.<br/>
+      <sub><b>Flutter · Cubit · NestJS · PostgreSQL · Prisma</b> — immutable ledger, idempotent writes, 419 test suites</sub><br/>
+      <a href="https://muhamedxzidan.github.io/#project-stocked">Case study →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://muhamedxzidan.github.io/#project-vaygoo"><img src="https://muhamedxzidan.github.io/assets/image/vaygoo_web.png" alt="Vaygoo web portal" /></a>
+      <h4>🛎️ Vaygoo — Tourism Booking Ecosystem (Team)</h4>
+      On-demand tourism and services platform with a mobile app and live web portal, published on both stores.<br/>
+      <sub><b>Flutter · Bloc · Supabase Realtime · Google Maps · OAuth</b> — GitFlow team workflow</sub><br/>
+      <a href="https://www.vaygoo.com">Web</a> · <a href="https://play.google.com/store/apps/details?id=com.vaygoo.travel">Google Play</a> · <a href="https://apps.apple.com/app/id6826380839">App Store</a> · <a href="https://muhamedxzidan.github.io/#project-vaygoo">Case study →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://muhamedxzidan.github.io/#project-laundry-system"><img src="https://muhamedxzidan.github.io/assets/image/laundry_system_orders.png" alt="Laundry System orders board" /></a>
+      <h4>🧺 Laundry System — Operations, POS & Car Wash</h4>
+      Web POS and admin panel, Android pickup-driver app and public order tracking: unified customer codes, WhatsApp invoices, live car-wash queue, cashbox ledger and payroll.<br/>
+      <sub><b>Flutter · Cubit · Cloud Firestore · WebUSB ESC/POS · QZ Tray</b> — 34 Firestore Rules modules</sub><br/>
+      <a href="https://muhamedxzidan.github.io/#project-laundry-system">Case study →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://muhamedxzidan.github.io/#project-pay-oil"><img src="https://muhamedxzidan.github.io/assets/image/payoil_pos.png" alt="Pay-Oil POS checkout" /></a>
+      <h4>🛢️ Pay-Oil POS — Point of Sale & Inventory</h4>
+      POS for car oil and accessories shops: sell by jerrycan or loose liter from one stock balance, supplier debt ledger, weighted average cost and barcode labels.<br/>
+      <sub><b>Flutter Web · Cubit · Firestore (Spark) · WebUSB 80mm printing</b> — F2–F10 cashier hotkeys</sub><br/>
+      <a href="https://muhamedxzidan.github.io/#project-pay-oil">Case study →</a>
+    </td>
+  </tr>
+</table>
 
-#### 📚 2. Bookia Store
-*A production-style Flutter bookstore app built with rigorous clean architecture and robust UX design.*
-*   **Features:** Complete auth flow (login, register, forgot password, OTP, reset password), localized English & Arabic support (`easy_localization`).
-*   **Key Tech:** Flutter, BLoC/Cubit, Feature-First structure, `pinput`, `dio` for API requests, `shared_preferences`, `skeletonizer`, custom animations.
-
-#### 🚗 3. Vaygoo (Team Project)
-*A multi-sided service platform connecting clients and service providers managed by a central admin dashboard.*
-*   **My Contributions:** Category organization, homepage layout restructuring, Google & Facebook login integration, localization system, profile module.
-*   **Key Tech:** Flutter, Supabase, Bloc, Git branching collaboration.
+More projects — Makhzani ERP, Bookia Store, Miss Safaa, Clean Code Laundry — on the **[portfolio](https://muhamedxzidan.github.io/)**.
 
 ---
 
-### 📞 Contact & Socials
+### 🛠️ Tech Stack
 
-*   **Portfolio:** [muhamedxzidan.github.io](https://muhamedxzidan.github.io)
-*   **WhatsApp / Phone:** [+20 1210560229](https://wa.me/201210560229)
-*   **LinkedIn:** [linkedin.com/in/mohamedxzidan](https://www.linkedin.com/in/mohamedxzidan/)
-*   **Email:** [mohamed.zidanx99@gmail.com](mailto:mohamed.zidanx99@gmail.com)
-*   **Facebook:** [facebook.com/mohamedxzedan](https://www.facebook.com/mohamedxzedan)
-*   **GitHub:** [github.com/muhamedxzidan](https://github.com/muhamedxzidan)
+- **Languages & Frameworks:** Dart, Flutter (Android, iOS, Web, Windows Desktop), OOP, SOLID
+- **Architecture & State:** Clean Architecture, Feature-First design, BLoC / Cubit, Repository pattern, GetIt, go_router
+- **Backend & Data:** Firebase (Auth, Firestore, Hosting, Storage), Supabase (Realtime, Auth), Isar, Hive, SQLite
+- **Tools:** REST APIs & Dio, Git / GitHub (GitFlow, PRs), GitHub Actions CI/CD, Postman, Google Play Console
+- **Hardware & Printing:** ESC/POS thermal receipts and barcode labels via WebUSB
+- **AI-assisted engineering:** Claude Code, Cursor, prompt engineering for architecture and refactoring
+
+---
+
+### 📫 Contact
+
+[Portfolio](https://muhamedxzidan.github.io/) · [LinkedIn](https://www.linkedin.com/in/mohamedxzidan/) · [Email](mailto:mohamed.zidanx99@gmail.com) · [WhatsApp](https://wa.me/201210560229) · [Facebook](https://www.facebook.com/mohamedxzedan)
